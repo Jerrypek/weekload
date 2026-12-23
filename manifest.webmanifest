@@ -1,0 +1,30 @@
+{
+ "name": "Weekload",
+ "short_name": "Weekload",
+ "description": "Week by week strength training log",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#1550b8",
+ "theme_color": "#1550b8",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
